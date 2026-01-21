@@ -1,1 +1,51 @@
-/* You can add global styles to this file, and also import other style files */
+/* Import the main styles from assets */
+@import './app/assets/style/index.css';
+
+/* Override Bootstrap styles for the title */
+.todolist h1 {
+  color: #6b5b4c;
+  font-weight: 300;
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+/* Todo item styling */
+li.todo-item {
+  padding: 12px 15px;
+  font-size: 16px;
+}
+
+li.todo-item .checkbox {
+  margin: 0;
+}
+
+li.todo-item .checkbox label {
+  font-weight: normal;
+  cursor: pointer;
+}
+
+li.todo-item .checkbox input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+/* Input styling */
+.form-control.add-todo {
+  height: 46px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.form-control.add-todo:focus {
+  border-color: #66afe9;
+  box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 8px rgba(102, 175, 233, .6);
+}
+
+/* Override clearfix */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
